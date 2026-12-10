@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sei pronto per il CILS B1? Test gratuito in 3 minuti</title>
+<meta name="description" content="10 domande di grammatica, 3 minuti. Scopri il tuo punto debole prima dell'esame CILS B1 (Cittadinanza e Standard). Test gratuito della prof.ssa Maria.">
+<meta name="theme-color" content="#c8202f">
+<meta name="color-scheme" content="light">
+
+<!-- Open Graph (anteprima del link su Instagram, WhatsApp, Facebook) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Sei pronto per il CILS B1? Scoprilo in 3 minuti">
+<meta property="og:description" content="10 domande, risultato subito e il tuo punto debole. Test gratuito della prof.ssa Maria.">
+<!-- Quando la pagina è online, aggiungi un'immagine 1200x630 con l'URL completo, ad esempio:
+<meta property="og:image" content="https://TUO-SITO/og.jpg">
+<meta property="og:url" content="https://TUO-SITO/">
+-->
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --paper: #f2e8d0;
+    --paper-light: #faf4e4;
+    --ink: #221c18;
+    --ink-soft: #5a4f45;
+    --red: #c8202f;
+    --red-dark: #9c1724;
+    --green: #0f7a3f;
+    --green-dark: #0a5c2f;
+    --white: #fffdf7;
+    --rule: rgba(34, 28, 24, .18);
+    --display: "Oswald", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+    --body: "Lora", Georgia, "Times New Roman", serif;
+    --script: "Great Vibes", "Snell Roundhand", "Brush Script MT", cursive;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background-color: var(--paper);
+    /* carta: leggera grana e vignettatura, solo CSS */
+    background-image:
+      radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.55), rgba(255,255,255,0) 60%),
+      radial-gradient(ellipse at 50% 120%, rgba(120,80,30,.16), rgba(120,80,30,0) 60%),
+      repeating-linear-gradient(0deg, rgba(90,60,20,.025) 0 1px, transparent 1px 3px);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 18px;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+  .tricolore { display: flex; height: 8px; }
+  .tricolore span { flex: 1; }
+  .tricolore span:nth-child(1) { background: var(--green); }
+  .tricolore span:nth-child(2) { background: var(--white); }
+  .tricolore span:nth-child(3) { background: var(--red); }
+
+  .wrap { max-width: 520px; margin: 0 auto; padding: 0 16px; }
+
+  /* ---------- HERO ---------- */
+  .hero { position: relative; padding: 20px 0 8px; overflow: hidden; }
+  .kicker {
+    font-family: var(--display); font-weight: 500; text-transform: uppercase;
+    letter-spacing: .14em; font-size: 13px; color: var(--green-dark);
+    display: flex; align-items: center; gap: 8px; margin: 0 0 6px;
+  }
+  .kicker::before, .kicker::after { content: ""; height: 2px; background: var(--green); flex: 0 0 18px; }
+  .kicker::after { flex: 1; background: var(--rule); }
+  h1 {
+    font-family: var(--display); font-weight: 700; text-transform: uppercase;
+    color: var(--red); font-size: clamp(38px, 11.5vw, 58px); line-height: .98;
+    letter-spacing: -.005em; margin: 0;
+    text-shadow: 2px 2px 0 rgba(34,28,24,.12);
+  }
+  .banner {
+    position: relative; margin: 14px -40px 4px; padding: 8px 40px 9px;
+    background: var(--red); color: var(--paper-light);
+    transform: rotate(-2.5deg);
+    font-family: var(--display); font-weight: 700; text-transform: uppercase;
+    font-size: 22px; letter-spacing: .06em; text-align: center;
+    box-shadow: 0 3px 0 var(--red-dark);
+  }
+  .banner::before, .banner::after {
+    content: ""; position: absolute; left: 0; right: 0; height: 2px; background: var(--paper-light); opacity: .7;
+  }
+  .banner::before { top: 4px; } .banner::after { bottom: 4px; }
+  .hero-note { font-size: 15px; color: var(--ink-soft); margin: 12px 0 0; font-style: italic; }
+  .hero.compact .banner, .hero.compact .hero-note { display: none; }
+  .hero.compact h1 { font-size: 30px; }
+  .hero.compact { padding-top: 12px; }
+
+  /* ---------- CARD / QUIZ ---------- */
+  .card {
+    background: var(--paper-light);
+    border: 2px solid var(--ink);
+    box-shadow: 5px 5px 0 var(--red);
+    padding: 18px 16px 18px;
+    margin: 16px 0 24px;
+    position: relative;
+  }
+  .card::before { /* doppio filetto da poster */
+    content: ""; position: absolute; inset: 4px; border: 1px solid var(--rule); pointer-events: none;
+  }
+  .progress-row {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-family: var(--display); text-transform: uppercase; letter-spacing: .08em; font-size: 13px; color: var(--ink-soft);
+    margin-bottom: 6px;
+  }
+  .progress { height: 8px; background: rgba(34,28,24,.1); border: 1px solid var(--ink); margin-bottom: 16px; }
+  .progress > div { height: 100%; width: 0; background: linear-gradient(90deg, var(--green) 0 33%, var(--paper-light) 33% 66%, var(--red) 66%); background-size: 60px 100%; transition: width .35s ease; }
+  .q-text { font-size: 21px; line-height: 1.4; margin: 0 0 16px; font-weight: 600; outline: none; }
+  .q-text .blank { display: inline-block; min-width: 3.2em; border-bottom: 2px solid var(--red); color: transparent; line-height: 1; }
+  .q-text .blank.filled { color: var(--green-dark); min-width: 0; padding: 0 2px; }
+  .q-text .dialog { display: block; font-weight: 400; color: var(--ink-soft); font-size: 18px; margin-bottom: 4px; }
+  .options { display: grid; gap: 10px; }
+  .opt {
+    display: flex; align-items: center; gap: 12px; width: 100%; min-height: 54px;
+    padding: 10px 14px; text-align: left; cursor: pointer;
+    font-family: var(--body); font-size: 18px; color: var(--ink); line-height: 1.3;
+    background: var(--white); border: 2px solid var(--ink); border-radius: 0;
+    transition: background-color .15s, transform .1s;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .opt .letter {
+    flex: 0 0 30px; height: 30px; display: grid; place-items: center;
+    font-family: var(--display); font-weight: 700; font-size: 16px;
+    border: 2px solid var(--ink); border-radius: 50%;
+  }
+  .opt:hover:not(:disabled) { background: #fff3d6; }
+  .opt:active:not(:disabled) { transform: translateY(1px); }
+  .opt:focus-visible, .btn:focus-visible, a:focus-visible, button:focus-visible, .q-text:focus-visible, h2:focus-visible {
+    outline: 3px solid var(--green); outline-offset: 3px;
+  }
+  .opt:disabled { cursor: default; opacity: 1; }
+  .opt.is-correct { background: var(--green); color: var(--white); border-color: var(--green-dark); }
+  .opt.is-correct .letter { border-color: var(--white); }
+  .opt.is-wrong { background: var(--red); color: var(--white); border-color: var(--red-dark); }
+  .opt.is-wrong .letter { border-color: var(--white); }
+  .opt.is-dim { opacity: .55; }
+  .feedback { min-height: 0; margin-top: 14px; font-size: 17px; }
+  .feedback strong { font-family: var(--display); text-transform: uppercase; letter-spacing: .06em; font-size: 20px; margin-right: 6px; }
+  .feedback.ok strong { color: var(--green-dark); }
+  .feedback.ko strong { color: var(--red); }
+
+  /* ---------- BUTTONS ---------- */
+  .btn {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    width: 100%; min-height: 56px; padding: 12px 18px; margin-top: 14px;
+    font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase;
+    text-decoration: none; text-align: center; cursor: pointer;
+    border: 2px solid var(--ink); border-radius: 0;
+    background: var(--red); color: var(--white); box-shadow: 4px 4px 0 var(--ink);
+    transition: transform .1s, box-shadow .1s;
+  }
+  .btn:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
+  .btn.green { background: var(--green); }
+  .btn.ghost { background: transparent; color: var(--ink); box-shadow: none; font-size: 17px; min-height: 50px; }
+  .btn.small { font-size: 16px; min-height: 46px; }
+
+  /* ---------- RESULT ---------- */
+  .stamp-wrap { display: flex; align-items: center; gap: 16px; margin: 4px 0 12px; }
+  .stamp {
+    flex: 0 0 120px; height: 120px; border-radius: 50%;
+    border: 4px double var(--red); color: var(--red);
+    display: grid; place-items: center; transform: rotate(-8deg);
+    font-family: var(--display); font-weight: 700; line-height: 1; text-align: center;
+  }
+  .stamp b { font-size: 46px; display: block; }
+  .stamp small { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; display: block; margin-top: 4px; }
+  h2 {
+    font-family: var(--display); font-weight: 700; text-transform: uppercase; color: var(--red);
+    font-size: 26px; line-height: 1.1; margin: 0 0 8px; outline: none;
+  }
+  h3 {
+    font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
+    font-size: 19px; margin: 22px 0 8px; color: var(--ink);
+    display: flex; align-items: center; gap: 10px;
+  }
+  h3::after { content: ""; flex: 1; height: 2px; background: var(--rule); }
+  .band-title { font-size: 22px; color: var(--green-dark); }
+  .weak {
+    background: var(--white); border-left: 6px solid var(--red); padding: 10px 12px; margin: 12px 0;
+  }
+  .weak .label { font-family: var(--display); text-transform: uppercase; letter-spacing: .1em; font-size: 13px; color: var(--ink-soft); display: block; }
+  .weak .val { font-family: var(--display); font-weight: 700; font-size: 22px; color: var(--red); }
+  .errors { list-style: none; padding: 0; margin: 0; }
+  .errors li { padding: 12px 0; border-top: 1px dashed var(--rule); font-size: 16.5px; }
+  .errors li:first-child { border-top: 0; }
+  .errors .n { font-family: var(--display); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
+  .errors .s { display: block; font-weight: 600; margin: 2px 0; }
+  .errors .s b { color: var(--green-dark); text-decoration: underline; text-decoration-thickness: 2px; }
+  .errors .yours { color: var(--red); }
+  .errors .why { display: block; margin-top: 4px; }
+  .bridge { background: var(--ink); color: var(--paper-light); padding: 16px; margin: 18px -16px; position: relative; }
+  .bridge h3 { color: var(--paper-light); margin-top: 0; }
+  .bridge h3::after { background: rgba(255,255,255,.25); }
+  .bridge p { margin: 0 0 10px; font-size: 16.5px; }
+  .parts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 10px 0; padding: 0; list-style: none; }
+  .parts li { border: 1px solid rgba(255,255,255,.35); padding: 6px 8px; font-family: var(--display); text-transform: uppercase; letter-spacing: .06em; font-size: 15px; }
+  .parts li.done { background: var(--green); border-color: var(--green); }
+  .parts li span { display: block; font-family: var(--body); text-transform: none; letter-spacing: 0; font-size: 13px; opacity: .85; }
+  .offer { border: 2px solid var(--green); background: #eef5e9; padding: 14px; margin: 14px 0; }
+  .offer .tag { font-family: var(--display); text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--green-dark); }
+  .offer h4 { font-family: var(--display); font-size: 21px; margin: 2px 0 6px; text-transform: uppercase; color: var(--green-dark); }
+  .offer p { margin: 0; font-size: 16.5px; }
+  .code-box {
+    text-align: center; border: 2px dashed var(--red); background: var(--white);
+    padding: 12px; margin: 14px 0 4px;
+  }
+  .code-box .label { font-family: var(--display); text-transform: uppercase; letter-spacing: .12em; font-size: 13px; color: var(--ink-soft); }
+  .code { font-family: var(--display); font-weight: 700; font-size: 32px; letter-spacing: .06em; color: var(--red); word-break: break-all; }
+  .hint { font-size: 15px; color: var(--ink-soft); margin: 8px 0 0; }
+  .after-dm { margin-top: 12px; padding: 12px; background: var(--white); border: 1px solid var(--rule); font-size: 16px; }
+  .after-dm textarea {
+    width: 100%; min-height: 96px; margin: 8px 0; padding: 10px; font: 16px/1.4 var(--body);
+    border: 2px solid var(--ink); background: var(--paper-light); color: var(--ink); resize: vertical;
+  }
+  .ok-msg { color: var(--green-dark); font-weight: 600; }
+  .ko-msg { color: var(--red); font-weight: 600; }
+
+  /* ---------- ABOUT ---------- */
+  .about { margin: 8px 0 24px; }
+  .photo { margin: 0 0 12px; }
+  .photo img { display: block; width: 100%; height: auto; border: 2px solid var(--ink); box-shadow: 5px 5px 0 var(--green); filter: sepia(.15) contrast(1.02); }
+  .byline { display: flex; align-items: center; gap: 12px; margin: 14px 0 0; }
+  .byline[hidden] { display: none; }
+  .byline img { width: 72px; height: 72px; flex: none; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 3px solid var(--red); box-shadow: 0 0 0 3px var(--paper-light), 0 0 0 5px var(--green); }
+  .byline p { margin: 0; font-size: 15px; line-height: 1.35; }
+  .byline b { display: block; }
+  .byline.cta { margin: 0 0 14px; }
+  .signature { font-family: var(--script); font-size: 42px; color: var(--red); line-height: 1; margin: 4px 0 0; }
+  .signature.small { font-size: 30px; text-align: right; margin: 10px 0 0; }
+  .facts { list-style: none; padding: 0; margin: 10px 0; }
+  .facts li { padding: 7px 0 7px 26px; position: relative; font-size: 16.5px; border-bottom: 1px solid var(--rule); }
+  .facts li::before { content: ""; position: absolute; left: 2px; top: 15px; width: 12px; height: 8px; background: linear-gradient(90deg, var(--green) 0 33%, var(--white) 33% 66%, var(--red) 66%); outline: 1px solid var(--rule); }
+  .dates { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
+  .dates div { border: 2px solid var(--ink); background: var(--paper-light); padding: 10px; text-align: center; }
+  .dates b { display: block; font-family: var(--display); font-size: 26px; color: var(--red); line-height: 1.1; }
+  .dates div > span { font-size: 14px; color: var(--ink-soft); }
+  .link-plain { color: var(--red-dark); font-weight: 600; }
+  .share-note { font-size: 15px; color: var(--green-dark); text-align: center; min-height: 1.5em; margin: 6px 0 0; }
+
+  footer { text-align: center; font-size: 13px; color: var(--ink-soft); padding: 8px 16px 32px; }
+
+  /* ---------- CONSENT (solo se c'è un Meta Pixel ID) ---------- */
+  .consent {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+    background: var(--ink); color: var(--paper-light); padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    font-size: 15px; box-shadow: 0 -3px 0 var(--red);
+  }
+  .consent p { margin: 0 0 8px; max-width: 520px; margin-left: auto; margin-right: auto; }
+  .consent .row { display: flex; gap: 10px; max-width: 520px; margin: 0 auto; }
+  .consent button { flex: 1; min-height: 44px; font-family: var(--display); font-size: 16px; text-transform: uppercase; letter-spacing: .05em; border: 2px solid var(--paper-light); cursor: pointer; }
+  .consent .yes { background: var(--green); color: var(--white); border-color: var(--green); }
+  .consent .no { background: transparent; color: var(--paper-light); }
+
+  [hidden] { display: none !important; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+
+  @media (min-width: 700px) {
+    .wrap { padding: 0 24px; }
+    .bridge { margin: 18px -16px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<main class="wrap">
+  <header class="hero" id="hero">
+    <p class="kicker">Test gratuito · CILS B1</p>
+    <h1>Sei pronto per il CILS&nbsp;B1?</h1>
+    <div class="banner">Scoprilo in 3 minuti</div>
+    <p class="hero-note">10 domande di grammatica. Rispondi subito: la prima è qui sotto.</p>
+    <!-- Foto di Maria in alto: appare solo se CONFIG.photo è impostato -->
+    <div class="byline" hidden>
+      <img class="maria-face" alt="La prof.ssa Maria" width="72" height="72">
+      <p><b>Test preparato dalla prof.ssa Maria</b>Dottorato in italianistica · preparazione CILS</p>
+    </div>
+  </header>
+
+  <!-- QUIZ -->
+  <section class="card" id="quiz" aria-labelledby="q-text">
+    <div class="progress-row">
+      <span id="progress-label">Domanda 1 di 10</span>
+      <span>CILS B1</span>
+    </div>
+    <div class="progress" role="progressbar" aria-label="Avanzamento del test" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="progress">
+      <div id="progress-fill"></div>
+    </div>
+    <p class="q-text" id="q-text" tabindex="-1"></p>
+    <div class="options" id="options" role="group" aria-labelledby="q-text"></div>
+    <div class="feedback" id="feedback" aria-live="polite"></div>
+    <button class="btn green" id="next-btn" type="button" hidden>Avanti →</button>
+  </section>
+
+  <!-- RISULTATO -->
+  <section id="result" hidden>
+    <div class="card">
+      <div class="stamp-wrap">
+        <div class="stamp" aria-hidden="true"><div><b id="r-score-stamp">0/10</b><small>risposte giuste</small></div></div>
+        <div>
+          <h2 id="r-title" tabindex="-1">Il tuo risultato</h2>
+          <p class="sr-only" id="r-score-sr"></p>
+          <p class="band-title" id="r-band" style="margin:0;font-family:var(--display);font-weight:700;"></p>
+        </div>
+      </div>
+      <p id="r-band-text" style="margin:0"></p>
+
+      <div class="weak" id="r-weak-box">
+        <span class="label">Il tuo punto debole</span>
+        <span class="val" id="r-weak"></span>
+        <span id="r-weak-detail" style="display:block;font-size:15px;color:var(--ink-soft)"></span>
+      </div>
+
+      <div id="r-errors-wrap">
+        <h3>Le tue risposte sbagliate</h3>
+        <ol class="errors" id="r-errors"></ol>
+      </div>
+
+      <div class="bridge">
+        <h3>Attenzione: questo è solo l'inizio</h3>
+        <p>Questo test misura <b>solo la grammatica</b>. Non è un esame ufficiale e non dice se passerai il CILS.</p>
+        <p>L'esame CILS B1 ha <b>quattro prove</b>, e c'è anche il tempo da gestire:</p>
+        <ul class="parts">
+          <li>Ascolto<span>capire audio veri</span></li>
+          <li>Lettura<span>testi e domande</span></li>
+          <li>Scrittura<span>lettere e testi brevi</span></li>
+          <li>Orale<span>parlare con l'esaminatore</span></li>
+        </ul>
+        <p style="margin:0">La grammatica aiuta in tutte e quattro. Ma per l'esame servono anche pratica, strategia e sicurezza.</p>
+      </div>
+
+      <div class="offer" id="r-offer">
+        <span class="tag">Il passo giusto per te</span>
+        <h4 id="r-offer-title"></h4>
+        <p id="r-offer-text"></p>
+      </div>
+
+      <div class="code-box">
+        <div class="label">Il tuo codice personale</div>
+        <div class="code" id="r-code">B1-0-TEMPI</div>
+      </div>
+      <p class="hint">Manda questo codice a Maria: dal codice capisce subito il tuo livello e ti risponde personalmente.</p>
+
+      <div class="byline cta" hidden>
+        <img class="maria-face" alt="La prof.ssa Maria" width="72" height="72" loading="lazy">
+        <p><b>Ti risponde Maria, di persona.</b>Niente risposte automatiche.</p>
+      </div>
+      <a class="btn" id="dm-btn" href="#" target="_blank" rel="noopener">Invia il tuo codice a Maria</a>
+      <a class="btn green" id="wa-btn" href="#" target="_blank" rel="noopener" hidden>Scrivi su WhatsApp</a>
+
+      <div class="after-dm" id="after-dm" hidden>
+        <p id="after-dm-status" style="margin:0"></p>
+        <label for="dm-text" id="dm-text-label">Il tuo messaggio:</label>
+        <textarea id="dm-text" readonly></textarea>
+        <a class="btn small" id="dm-open" href="#" target="_blank" rel="noopener">Apri la chat con Maria</a>
+      </div>
+    </div>
+
+    <!-- CHI È LA PROF.SSA MARIA -->
+    <section class="about card" aria-labelledby="about-title">
+      <!-- FOTO DI MARIA: imposta CONFIG.photo (es. "maria.jpg"). Se è vuoto, questo blocco resta nascosto. -->
+      <figure class="photo" id="photo" hidden>
+        <img id="photo-img" alt="La prof.ssa Maria" width="800" height="1000" loading="lazy">
+      </figure>
+      <h3 id="about-title" style="margin-top:0">Chi è la prof.ssa Maria</h3>
+      <p style="margin:0 0 8px;font-size:16.5px">Maria ha un <b>dottorato di ricerca (PhD) in italianistica</b> ed è specialista di lingua italiana. Prepara studenti stranieri all'esame CILS B1, per la cittadinanza e per il livello standard.</p>
+
+      <h3>Il Flash Course CILS B1</h3>
+      <ul class="facts">
+        <li>Mini-gruppi: massimo <span class="cfg-seats">5</span> studenti</li>
+        <li>Lezioni individuali</li>
+        <li>Simulazioni complete su prove ufficiali: Ascolto, Lettura, Scrittura, Orale</li>
+        <li>Strategie per gestire il tempo all'esame</li>
+        <li>Feedback personalizzato sui tuoi testi e sul tuo orale</li>
+      </ul>
+      <div class="dates">
+        <div><b class="cfg-start">1° Febbraio</b><span>inizio del corso</span></div>
+        <div><b><span class="cfg-seats">5</span> posti</b><span>al massimo per gruppo</span></div>
+      </div>
+      <p style="font-size:16px;margin:0">Hai già deciso? <a class="link-plain" id="enrol-link" href="#" target="_blank" rel="noopener">Iscriviti direttamente al Flash Course →</a></p>
+      <p class="signature small">la prof.ssa Maria</p>
+    </section>
+
+    <section class="card" aria-labelledby="share-title">
+      <h3 id="share-title" style="margin-top:0">Sfida un amico</h3>
+      <p style="margin:0;font-size:16.5px">Anche un tuo amico prepara il CILS B1? Mandagli il test: vediamo chi fa più punti.</p>
+      <button class="btn green" id="share-btn" type="button">Sfida un amico</button>
+      <p class="share-note" id="share-note" aria-live="polite"></p>
+      <button class="btn ghost" id="restart-btn" type="button">Rifai il test</button>
+    </section>
+  </section>
+
+  <noscript><p class="card">Per fare il test devi attivare JavaScript nel browser.</p></noscript>
+</main>
+
+<footer>
+  <p style="margin:0">Test gratuito e non ufficiale. Non è collegato all'Università per Stranieri di Siena.</p>
+  <p class="signature" style="font-size:28px;margin-top:6px">la prof.ssa Maria</p>
+</footer>
+
+<div class="consent" id="consent" role="region" aria-label="Consenso cookie" hidden>
+  <p>Usiamo il pixel di Meta (cookie) solo per misurare la pubblicità su Instagram. Il test funziona anche se rifiuti.</p>
+  <div class="row">
+    <button type="button" class="no" id="consent-no">Rifiuta</button>
+    <button type="button" class="yes" id="consent-yes">Accetta</button>
+  </div>
+</div>
+
+<script>
+/* =====================================================================
+   CONFIG — tutto quello che si può cambiare è qui.
+   ===================================================================== */
+const CONFIG = {
+  instagram: "real_life_italian",            // nome utente Instagram, senza @
+  enrolUrl: "https://tinyurl.com/ajy7v4w4",  // link per l'iscrizione diretta
+  startDate: "1° Febbraio",                  // data di inizio del Flash Course
+  seats: 5,                                  // posti massimi per gruppo
+  whatsapp: "",                              // es. "393401234567" (solo cifre, con prefisso). Vuoto = nessun bottone WhatsApp
+  metaPixelId: "",                           // es. "123456789012345". Vuoto = nessun tracciamento, nessun cookie, nessun banner
+  photo: ""                                  // es. "maria.jpg" (file accanto a index.html). Vuoto = foto nascosta
+};
+
+/* =====================================================================
+   DOMANDE — "correct" è il testo della risposta giusta.
+   Le opzioni vengono mescolate a ogni caricamento.
+   ===================================================================== */
+const QUESTIONS = [
+  { area: "TEMPI",
+    text: "Ieri sera mentre ___ la cena, è arrivato Marco.",
+    options: ["ho preparato", "preparavo", "preparo"], correct: "preparavo",
+    why: "Con «mentre» descriviamo un'azione in corso nel passato: si usa l'imperfetto (preparavo). L'azione che arriva all'improvviso va al passato prossimo (è arrivato)." },
+  { area: "PRONOMI",
+    text: "Non ho ancora visto il film, ma ___ guardo stasera.",
+    options: ["gli", "lo", "ne"], correct: "lo",
+    why: "«Il film» è maschile singolare ed è l'oggetto diretto di «guardare» (guardo il film): il pronome è «lo»." },
+  { area: "TEMPI",
+    text: "Domani devo alzarmi presto perché il treno ___ alle sette.",
+    options: ["parte", "è partito", "partiva"], correct: "parte",
+    why: "Per orari e programmi fissi (treni, aerei, lezioni) l'italiano usa il presente anche per il futuro: domani il treno parte alle sette." },
+  { area: "TEMPI",
+    text: "Ogni domenica andiamo al mercato e ___ frutta fresca per tutta la settimana.",
+    options: ["compriamo", "compravamo", "compreremo"], correct: "compriamo",
+    why: "«Ogni domenica» indica un'abitudine di oggi, e la frase è al presente (andiamo): quindi anche «compriamo»." },
+  { area: "CONNETTIVI",
+    text: "Abito in Italia ___ tre anni, ma imparo sempre parole nuove.",
+    options: ["per", "da", "tra"], correct: "da",
+    why: "Per un'azione cominciata nel passato che continua ancora oggi si usa presente + «da»: abito in Italia da tre anni (e ci abito ancora)." },
+  { area: "PRONOMI",
+    dialog: "Hai già parlato con Giulia?",
+    text: "— Sì, ___ ho telefonato stamattina.",
+    options: ["la", "le", "ci"], correct: "le",
+    why: "Si dice «telefonare a qualcuno»: «a Giulia» è un oggetto indiretto femminile, quindi il pronome è «le»." },
+  /* DA CONFERMARE (Marija): questa domanda sostituisce l'originale
+     "Vado al supermercato: ___ comprare il pane e il latte." (devo / posso / voglio),
+     dove tutte e tre le risposte erano grammaticalmente corrette. */
+  { area: "MODALI",
+    text: "Non posso uscire stasera: ___ studiare per l'esame.",
+    options: ["devo", "so", "ho"], correct: "devo",
+    why: "Per un obbligo o una necessità si usa «dovere»: devo studiare. «So studiare» vuol dire «sono capace di studiare»; «ho studiare» non esiste (si dice «ho da studiare»)." },
+  { area: "CONNETTIVI",
+    text: "Non sono uscito ___ pioveva molto forte.",
+    options: ["quindi", "perché", "anche se"], correct: "perché",
+    why: "La pioggia è la causa: non sono uscito. Per dare la causa si usa «perché». «Quindi» introduce una conseguenza, «anche se» un contrasto." },
+  { area: "PRONOMI",
+    dialog: "Quanti caffè bevi al giorno?",
+    text: "— ___ bevo solo due.",
+    options: ["Li", "Ci", "Ne"], correct: "Ne",
+    why: "Quando diciamo una quantità (due, tre, molti…) di qualcosa già nominato, usiamo «ne»: ne bevo due = bevo due caffè." },
+  { area: "LESSICO",
+    text: "Che cosa significa «Non vedo l'ora di partire»?",
+    options: ["Non ho l'orologio per sapere quando parto.", "Ho moltissima voglia di partire, sono emozionato.", "Ho paura di arrivare in ritardo alla partenza."],
+    correct: "Ho moltissima voglia di partire, sono emozionato.",
+    why: "«Non vedo l'ora di…» è un modo di dire molto comune: significa che aspetti qualcosa con grande desiderio. Non parla di orologi né di ritardi." }
+];
+
+const AREAS = {
+  TEMPI:      { label: "Tempi verbali",              detail: "presente, passato prossimo e imperfetto" },
+  PRONOMI:    { label: "Pronomi",                    detail: "lo, le, ne" },
+  CONNETTIVI: { label: "Preposizioni e connettivi",  detail: "da + tempo, perché, quindi, anche se" },
+  MODALI:     { label: "Verbi modali",               detail: "dovere, potere, sapere" },
+  LESSICO:    { label: "Lessico ed espressioni",     detail: "modi di dire comuni" }
+};
+const AREA_ORDER = ["TEMPI", "PRONOMI", "CONNETTIVI", "MODALI", "LESSICO"];
+
+const BANDS = [
+  { min: 8, title: "Ottima base",
+    text: "Sei pronto/a per una preparazione mirata al CILS B1.",
+    offerTitle: "Flash Course CILS B1",
+    offerText: () => `La grammatica c'è. Ora ti serve il formato dell'esame: simulazioni complete, tempi, strategie. Mini-gruppo di massimo ${CONFIG.seats} studenti, inizio ${CONFIG.startDate}.` },
+  { min: 5, title: "Molto vicino/a",
+    text: "Sai già parecchio, ma ti servono struttura e sicurezza per l'esame.",
+    offerTitle: "Flash Course + 15 minuti gratis",
+    offerText: () => `Prima facciamo insieme un controllo gratuito del tuo orale (15 minuti). Poi decidi se entrare nel Flash Course: mini-gruppo di massimo ${CONFIG.seats} studenti, inizio ${CONFIG.startDate}.` },
+  { min: 0, title: "Prima le basi",
+    text: "Prima conviene consolidare le basi A2 prima del formato d'esame — scegliamo insieme il passo giusto.",
+    offerTitle: "Prima lezioni individuali",
+    offerText: () => `Con alcune lezioni individuali rinforziamo le basi A2, al tuo ritmo. Quando sei pronto/a, entri in un gruppo B1. Scrivi a Maria: ti dice da dove cominciare.` }
+];
+
+/* ===================================================================== */
+const $ = (id) => document.getElementById(id);
+const state = { order: [], index: 0, answers: [], started: false };
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+function sentenceHTML(q, fill) {
+  const blank = fill
+    ? `<span class="blank filled">${esc(fill)}</span>`
+    : `<span class="blank" aria-label="spazio vuoto">___</span>`;
+  const t = esc(q.text).replace("___", blank);
+  return (q.dialog ? `<span class="dialog">${esc(q.dialog)}</span>` : "") + t;
+}
+
+function prepareQuiz() {
+  state.order = QUESTIONS.map((q) => shuffle(q.options));
+  state.index = 0;
+  state.answers = [];
+}
+
+function renderQuestion(focus) {
+  const i = state.index, q = QUESTIONS[i];
+  $("progress-label").textContent = `Domanda ${i + 1} di ${QUESTIONS.length}`;
+  $("progress").setAttribute("aria-valuenow", String(i));
+  $("progress-fill").style.width = `${(i / QUESTIONS.length) * 100}%`;
+  $("q-text").innerHTML = sentenceHTML(q);
+  const box = $("options");
+  box.innerHTML = "";
+  state.order[i].forEach((opt, k) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "opt";
+    b.dataset.value = opt;
+    b.innerHTML = `<span class="letter" aria-hidden="true">${"ABC"[k]}</span><span>${esc(opt)}</span>`;
+    b.addEventListener("click", () => answer(opt));
+    box.appendChild(b);
+  });
+  $("feedback").className = "feedback";
+  $("feedback").innerHTML = "";
+  $("next-btn").hidden = true;
+  if (focus) $("q-text").focus({ preventScroll: true });
+}
+
+function answer(value) {
+  const q = QUESTIONS[state.index];
+  if (state.answers[state.index] !== undefined) return;
+  if (!state.started) { state.started = true; track("QuizStart"); }
+  state.answers[state.index] = value;
+  const ok = value === q.correct;
+  document.querySelectorAll("#options .opt").forEach((b) => {
+    b.disabled = true;
+    if (b.dataset.value === q.correct) b.classList.add("is-correct");
+    else if (b.dataset.value === value) b.classList.add("is-wrong");
+    else b.classList.add("is-dim");
+  });
+  $("q-text").innerHTML = sentenceHTML(q, q.text.includes("___") ? q.correct : null);
+  const fb = $("feedback");
+  fb.className = "feedback " + (ok ? "ok" : "ko");
+  fb.innerHTML = ok
+    ? `<strong>Giusto!</strong>`
+    : `<strong>Sbagliato.</strong> La risposta giusta è: «${esc(q.correct)}». La spiegazione è alla fine.`;
+  $("progress-fill").style.width = `${((state.index + 1) / QUESTIONS.length) * 100}%`;
+  $("progress").setAttribute("aria-valuenow", String(state.index + 1));
+  const next = $("next-btn");
+  next.textContent = state.index === QUESTIONS.length - 1 ? "Vedi il risultato →" : "Avanti →";
+  next.hidden = false;
+  next.focus({ preventScroll: true });
+  if (next.getBoundingClientRect().bottom > window.innerHeight) next.scrollIntoView({ block: "nearest" });
+}
+
+function nextQuestion() {
+  if (state.index === 0) $("hero").classList.add("compact");
+  if (state.index < QUESTIONS.length - 1) {
+    state.index++;
+    renderQuestion(true);
+    $("quiz").scrollIntoView({ block: "start" });
+  } else {
+    showResult();
+  }
+}
+
+/* ---------- risultato ---------- */
+function computeResult() {
+  let score = 0;
+  const errors = {};
+  AREA_ORDER.forEach((a) => (errors[a] = 0));
+  const totals = {};
+  AREA_ORDER.forEach((a) => (totals[a] = 0));
+  const wrong = [];
+  QUESTIONS.forEach((q, i) => {
+    totals[q.area]++;
+    if (state.answers[i] === q.correct) score++;
+    else { errors[q.area]++; wrong.push(i); }
+  });
+  let area = "TOP";
+  if (score < QUESTIONS.length) {
+    // l'area con più errori; a parità, quella con la percentuale di errori più alta; poi l'ordine della lista
+    area = AREA_ORDER.slice().sort((a, b) =>
+      (errors[b] - errors[a]) || (errors[b] / totals[b] - errors[a] / totals[a]) || (AREA_ORDER.indexOf(a) - AREA_ORDER.indexOf(b))
+    )[0];
+  }
+  const band = BANDS.find((b) => score >= b.min);
+  return { score, area, band, wrong, code: `B1-${score}-${area}` };
+}
+
+let lastResult = null;
+function dmMessage(r) {
+  return `Ciao Maria! Ho fatto il test CILS B1. Il mio codice è ${r.code}. Che cosa mi consigli?`;
+}
+
+function showResult() {
+  const r = computeResult();
+  lastResult = r;
+  track("QuizComplete", { score: r.score, code: r.code });
+  $("quiz").hidden = true;
+  $("hero").hidden = true;
+  $("result").hidden = false;
+
+  $("r-score-stamp").textContent = `${r.score}/10`;
+  $("r-score-sr").textContent = `Hai risposto bene a ${r.score} domande su 10.`;
+  $("r-band").textContent = r.band.title;
+  $("r-band-text").textContent = r.band.text;
+
+  if (r.area === "TOP") {
+    $("r-weak-box").querySelector(".label").textContent = "Grammatica";
+    $("r-weak").textContent = "Nessun errore!";
+    $("r-weak-detail").textContent = "Adesso il lavoro vero è sulle quattro prove dell'esame.";
+  } else {
+    $("r-weak-box").querySelector(".label").textContent = "Il tuo punto debole";
+    $("r-weak").textContent = AREAS[r.area].label;
+    $("r-weak-detail").textContent = AREAS[r.area].detail;
+  }
+
+  const list = $("r-errors");
+  list.innerHTML = "";
+  r.wrong.forEach((i) => {
+    const q = QUESTIONS[i];
+    const li = document.createElement("li");
+    const fill = q.text.includes("___") ? q.text.replace("___", "\u0000") : null;
+    const sentence = fill
+      ? (q.dialog ? esc(q.dialog) + " " : "") + esc(fill).replace("\u0000", `<b>${esc(q.correct)}</b>`)
+      : esc(q.text) + ` <b>${esc(q.correct)}</b>`;
+    li.innerHTML =
+      `<span class="n">Domanda ${i + 1}</span>` +
+      `<span class="s">${sentence}</span>` +
+      `<span class="yours">Hai scelto: «${esc(state.answers[i])}»</span>` +
+      `<span class="why">${esc(q.why)}</span>`;
+    list.appendChild(li);
+  });
+  $("r-errors-wrap").hidden = r.wrong.length === 0;
+
+  $("r-offer-title").textContent = r.band.offerTitle;
+  $("r-offer-text").textContent = r.band.offerText();
+
+  $("r-code").textContent = r.code;
+  const igUrl = `https://ig.me/m/${encodeURIComponent(CONFIG.instagram)}`;
+  $("dm-btn").href = igUrl;
+  $("dm-open").href = igUrl;
+  $("after-dm").hidden = true;
+  if (CONFIG.whatsapp) {
+    const wa = $("wa-btn");
+    wa.hidden = false;
+    wa.href = `https://wa.me/${CONFIG.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(dmMessage(r))}`;
+  }
+  $("share-note").textContent = "";
+
+  window.scrollTo(0, 0);
+  $("r-title").focus({ preventScroll: true });
+}
+
+/* ---------- copia negli appunti ---------- */
+function legacyCopy(text) {
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.select();
+  ta.setSelectionRange(0, text.length);
+  let ok = false;
+  try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+  ta.remove();
+  return ok;
+}
+async function asyncCopy(text) {
+  if (!navigator.clipboard || !window.isSecureContext) return false;
+  try { await navigator.clipboard.writeText(text); return true; } catch (e) { return false; }
+}
+
+function openUrl(url) {
+  const w = window.open(url, "_blank");
+  if (!w) window.location.href = url;
+}
+
+async function onDmClick(ev) {
+  ev.preventDefault();
+  if (!lastResult) return;
+  const msg = dmMessage(lastResult);
+  const url = $("dm-btn").href;
+  track("Contact", null, true);
+  $("dm-text").value = msg;
+  $("after-dm").hidden = false;
+
+  // 1) copia sincrona: così possiamo aprire Instagram nello stesso tocco
+  if (legacyCopy(msg)) {
+    copied(true);
+    openUrl(url);
+    return;
+  }
+  // 2) API moderna degli appunti
+  if (await asyncCopy(msg)) {
+    copied(true);
+    window.location.href = url;
+    return;
+  }
+  // 3) niente appunti: mostriamo il testo da copiare a mano
+  copied(false);
+}
+function copied(ok) {
+  const s = $("after-dm-status");
+  if (ok) {
+    s.className = "ok-msg";
+    s.textContent = "Messaggio copiato ✓ Nella chat con Maria tieni premuto e scegli «Incolla».";
+  } else {
+    s.className = "ko-msg";
+    s.textContent = "Non riesco a copiare in automatico. Tieni premuto sul testo qui sotto, copialo e poi apri la chat.";
+    const ta = $("dm-text");
+    ta.focus({ preventScroll: true });
+    ta.select();
+  }
+}
+
+/* ---------- condividi ---------- */
+async function onShare() {
+  const url = location.href.split("#")[0].split("?")[0];
+  const text = lastResult
+    ? `Ho fatto ${lastResult.score}/10 al test CILS B1. E tu? Prova anche tu (3 minuti):`
+    : "Sei pronto per il CILS B1? Test gratuito in 3 minuti:";
+  const note = $("share-note");
+  if (navigator.share) {
+    try { await navigator.share({ title: "Sei pronto per il CILS B1?", text, url }); note.textContent = ""; return; }
+    catch (e) { if (e && e.name === "AbortError") return; }
+  }
+  const full = `${text} ${url}`;
+  if (legacyCopy(full) || await asyncCopy(full)) {
+    note.textContent = "Link copiato ✓ Incollalo in una chat con il tuo amico.";
+  } else {
+    note.textContent = "Copia questo link: " + url;
+  }
+}
+
+/* ---------- Meta Pixel (solo con ID e solo dopo il consenso) ---------- */
+let pixelOn = false;
+function loadPixel() {
+  if (pixelOn || !CONFIG.metaPixelId) return;
+  /* eslint-disable */
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  /* eslint-enable */
+  window.fbq("init", CONFIG.metaPixelId);
+  window.fbq("track", "PageView");
+  pixelOn = true;
+}
+function track(name, params, standard) {
+  if (!pixelOn || !window.fbq) return;
+  window.fbq(standard ? "track" : "trackCustom", name, params || {});
+}
+function setupConsent() {
+  if (!CONFIG.metaPixelId) return; // nessun ID: niente banner, niente cookie
+  let choice = null;
+  try { choice = localStorage.getItem("cils_consent"); } catch (e) {}
+  if (choice === "yes") { loadPixel(); return; }
+  if (choice === "no") return;
+  const bar = $("consent");
+  bar.hidden = false;
+  const save = (v) => { try { localStorage.setItem("cils_consent", v); } catch (e) {} bar.hidden = true; };
+  $("consent-yes").addEventListener("click", () => { save("yes"); loadPixel(); });
+  $("consent-no").addEventListener("click", () => save("no"));
+}
+
+/* ---------- avvio ---------- */
+function init() {
+  document.querySelectorAll(".cfg-seats").forEach((el) => (el.textContent = CONFIG.seats));
+  document.querySelectorAll(".cfg-start").forEach((el) => (el.textContent = CONFIG.startDate));
+  $("enrol-link").href = CONFIG.enrolUrl;
+  if (CONFIG.photo) {
+    const img = $("photo-img");
+    img.onerror = () => ($("photo").hidden = true);
+    img.src = CONFIG.photo;
+    $("photo").hidden = false;
+    document.querySelectorAll(".byline").forEach((b) => {
+      const f = b.querySelector(".maria-face");
+      f.onerror = () => (b.hidden = true);
+      f.src = CONFIG.photo;
+      b.hidden = false;
+    });
+  }
+  $("next-btn").addEventListener("click", nextQuestion);
+  $("dm-btn").addEventListener("click", onDmClick);
+  $("wa-btn").addEventListener("click", () => track("Contact", { channel: "whatsapp" }, true));
+  $("share-btn").addEventListener("click", onShare);
+  $("restart-btn").addEventListener("click", () => {
+    prepareQuiz();
+    state.started = false;
+    lastResult = null;
+    $("result").hidden = true;
+    $("hero").hidden = false;
+    $("hero").classList.remove("compact");
+    $("quiz").hidden = false;
+    renderQuestion(false);
+    window.scrollTo(0, 0);
+  });
+  setupConsent();
+  prepareQuiz();
+  renderQuestion(false);
+}
+init();
+</script>
+</body>
+</html>
