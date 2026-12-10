@@ -64,7 +64,7 @@
   .wrap { max-width: 520px; margin: 0 auto; padding: 0 16px; }
 
   /* ---------- HERO ---------- */
-  .hero { position: relative; padding: 20px 0 8px; overflow: hidden; }
+  .hero { position: relative; padding: 12px 0 4px; overflow: hidden; }
   .kicker {
     font-family: var(--display); font-weight: 500; text-transform: uppercase;
     letter-spacing: .14em; font-size: 13px; color: var(--green-dark);
@@ -79,7 +79,7 @@
     text-shadow: 2px 2px 0 rgba(34,28,24,.12);
   }
   .banner {
-    position: relative; margin: 14px -40px 4px; padding: 8px 40px 9px;
+    position: relative; margin: 10px -40px 4px; padding: 7px 40px 8px;
     background: var(--red); color: var(--paper-light);
     transform: rotate(-2.5deg);
     font-family: var(--display); font-weight: 700; text-transform: uppercase;
@@ -90,8 +90,7 @@
     content: ""; position: absolute; left: 0; right: 0; height: 2px; background: var(--paper-light); opacity: .7;
   }
   .banner::before { top: 4px; } .banner::after { bottom: 4px; }
-  .hero-note { font-size: 15px; color: var(--ink-soft); margin: 12px 0 0; font-style: italic; }
-  .hero.compact .banner, .hero.compact .hero-note { display: none; }
+  .hero.compact .banner { display: none; }
   .hero.compact h1 { font-size: 30px; }
   .hero.compact { padding-top: 12px; }
 
@@ -101,7 +100,7 @@
     border: 2px solid var(--ink);
     box-shadow: 5px 5px 0 var(--red);
     padding: 18px 16px 18px;
-    margin: 16px 0 24px;
+    margin: 12px 0 24px;
     position: relative;
   }
   .card::before { /* doppio filetto da poster */
@@ -164,65 +163,67 @@
   .btn.small { font-size: 16px; min-height: 46px; }
 
   /* ---------- RESULT ---------- */
-  .stamp-wrap { display: flex; align-items: center; gap: 16px; margin: 4px 0 12px; }
+  .stamp-wrap { display: flex; align-items: center; gap: 14px; margin: 0 0 10px; }
   .stamp {
-    flex: 0 0 120px; height: 120px; border-radius: 50%;
+    flex: 0 0 96px; height: 96px; border-radius: 50%;
     border: 4px double var(--red); color: var(--red);
     display: grid; place-items: center; transform: rotate(-8deg);
     font-family: var(--display); font-weight: 700; line-height: 1; text-align: center;
   }
-  .stamp b { font-size: 46px; display: block; }
-  .stamp small { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; display: block; margin-top: 4px; }
+  .stamp b { font-size: 36px; display: block; }
+  .stamp small { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; display: block; margin-top: 3px; }
   h2 {
     font-family: var(--display); font-weight: 700; text-transform: uppercase; color: var(--red);
-    font-size: 26px; line-height: 1.1; margin: 0 0 8px; outline: none;
+    font-size: 24px; line-height: 1.1; margin: 0 0 4px; outline: none;
   }
   h3 {
     font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
-    font-size: 19px; margin: 22px 0 8px; color: var(--ink);
+    font-size: 19px; margin: 0 0 8px; color: var(--ink);
     display: flex; align-items: center; gap: 10px;
   }
   h3::after { content: ""; flex: 1; height: 2px; background: var(--rule); }
-  .band-title { font-size: 22px; color: var(--green-dark); }
-  .weak {
-    background: var(--white); border-left: 6px solid var(--red); padding: 10px 12px; margin: 12px 0;
-  }
-  .weak .label { font-family: var(--display); text-transform: uppercase; letter-spacing: .1em; font-size: 13px; color: var(--ink-soft); display: block; }
-  .weak .val { font-family: var(--display); font-weight: 700; font-size: 22px; color: var(--red); }
+  .band-title { margin: 0; font-family: var(--display); font-weight: 700; font-size: 20px; color: var(--green-dark); }
+  .r-line { margin: 0 0 8px; font-size: 17px; }
+  .r-bridge { margin: 0 0 12px; font-size: 15.5px; color: var(--ink-soft); border-left: 4px solid var(--green); padding-left: 10px; }
+  .cta-meta { margin: 8px 0 0; text-align: center; font-family: var(--display); text-transform: uppercase; letter-spacing: .06em; font-size: 14px; color: var(--ink-soft); }
+  .ask { margin: 10px 0 0; text-align: center; font-size: 14.5px; color: var(--ink-soft); }
+  .ask a, .mini-links button { color: var(--ink-soft); font: inherit; text-decoration: underline; background: none; border: 0; padding: 4px 2px; cursor: pointer; }
+  .errs { margin-top: 14px; border-top: 1px solid var(--rule); padding-top: 8px; }
+  .errs summary { cursor: pointer; font-family: var(--display); text-transform: uppercase; letter-spacing: .06em; font-size: 15px; color: var(--ink); padding: 6px 0; min-height: 32px; }
+  .errs .weak-line { margin: 6px 0; font-size: 15.5px; }
   .errors { list-style: none; padding: 0; margin: 0; }
-  .errors li { padding: 12px 0; border-top: 1px dashed var(--rule); font-size: 16.5px; }
+  .errors li { padding: 12px 0; border-top: 1px dashed var(--rule); font-size: 16px; }
   .errors li:first-child { border-top: 0; }
   .errors .n { font-family: var(--display); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
   .errors .s { display: block; font-weight: 600; margin: 2px 0; }
   .errors .s b { color: var(--green-dark); text-decoration: underline; text-decoration-thickness: 2px; }
   .errors .yours { color: var(--red); }
   .errors .why { display: block; margin-top: 4px; }
-  .bridge { background: var(--ink); color: var(--paper-light); padding: 16px; margin: 18px -16px; position: relative; }
-  .bridge h3 { color: var(--paper-light); margin-top: 0; }
-  .bridge h3::after { background: rgba(255,255,255,.25); }
-  .bridge p { margin: 0 0 10px; font-size: 16.5px; }
-  .parts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 10px 0; padding: 0; list-style: none; }
-  .parts li { border: 1px solid rgba(255,255,255,.35); padding: 6px 8px; font-family: var(--display); text-transform: uppercase; letter-spacing: .06em; font-size: 15px; }
-  .parts li.done { background: var(--green); border-color: var(--green); }
-  .parts li span { display: block; font-family: var(--body); text-transform: none; letter-spacing: 0; font-size: 13px; opacity: .85; }
-  .offer { border: 2px solid var(--green); background: #eef5e9; padding: 14px; margin: 14px 0; }
-  .offer .tag { font-family: var(--display); text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--green-dark); }
-  .offer h4 { font-family: var(--display); font-size: 21px; margin: 2px 0 6px; text-transform: uppercase; color: var(--green-dark); }
-  .offer p { margin: 0; font-size: 16.5px; }
-  .code-box {
-    text-align: center; border: 2px dashed var(--red); background: var(--white);
-    padding: 12px; margin: 14px 0 4px;
+  .mini-links { text-align: center; font-size: 14.5px; color: var(--ink-soft); margin: 0 0 8px; }
+
+  /* ---------- ISCRIZIONE: barra in alto e barra fissa in basso ---------- */
+  .topbar {
+    max-width: 520px; margin: 0 auto; padding: 8px 16px 0;
+    display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    font-family: var(--display); text-transform: uppercase; letter-spacing: .08em; font-size: 12.5px; color: var(--ink-soft);
   }
-  .code-box .label { font-family: var(--display); text-transform: uppercase; letter-spacing: .12em; font-size: 13px; color: var(--ink-soft); }
-  .code { font-family: var(--display); font-weight: 700; font-size: 32px; letter-spacing: .06em; color: var(--red); word-break: break-all; }
-  .hint { font-size: 15px; color: var(--ink-soft); margin: 8px 0 0; }
-  .after-dm { margin-top: 12px; padding: 12px; background: var(--white); border: 1px solid var(--rule); font-size: 16px; }
-  .after-dm textarea {
-    width: 100%; min-height: 96px; margin: 8px 0; padding: 10px; font: 16px/1.4 var(--body);
-    border: 2px solid var(--ink); background: var(--paper-light); color: var(--ink); resize: vertical;
+  .topbar a {
+    color: var(--red-dark); font-weight: 700; text-decoration: none; white-space: nowrap;
+    border: 2px solid var(--red); padding: 3px 10px; min-height: 32px; display: inline-flex; align-items: center;
   }
-  .ok-msg { color: var(--green-dark); font-weight: 600; }
-  .ko-msg { color: var(--red); font-weight: 600; }
+  .enrol-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: var(--ink); color: var(--paper-light); box-shadow: 0 -3px 0 var(--red);
+    padding: 8px 16px calc(8px + env(safe-area-inset-bottom));
+    transition: transform .25s ease;
+  }
+  .enrol-bar.off { transform: translateY(110%); }
+  .enrol-bar .in { max-width: 520px; margin: 0 auto; display: flex; align-items: center; gap: 12px; }
+  .enrol-bar p { margin: 0; flex: 1; font-size: 13.5px; line-height: 1.25; }
+  .enrol-bar p b { display: block; font-family: var(--display); text-transform: uppercase; letter-spacing: .05em; font-size: 15px; font-weight: 500; }
+  .enrol-bar .btn { width: auto; flex: none; margin: 0; min-height: 46px; padding: 8px 18px; font-size: 18px; border-color: var(--paper-light); box-shadow: none; }
+  body { padding-bottom: var(--bar-h, 72px); }
+  #next-btn { scroll-margin-bottom: calc(var(--bar-h, 72px) + 12px); }
 
   /* ---------- ABOUT ---------- */
   .about { margin: 8px 0 24px; }
@@ -233,11 +234,11 @@
   .byline img { width: 72px; height: 72px; flex: none; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 3px solid var(--red); box-shadow: 0 0 0 3px var(--paper-light), 0 0 0 5px var(--green); }
   .byline p { margin: 0; font-size: 15px; line-height: 1.35; }
   .byline b { display: block; }
-  .byline.cta { margin: 0 0 14px; }
-  .byline.cta img { width: 112px; height: 112px; }
+  .byline.cta { margin: 0 0 4px; }
+  .byline.cta img { width: 88px; height: 88px; }
   .byline.cta p { font-size: 16px; }
-  .hero .byline { gap: 16px; margin: 16px 0 6px; padding: 0 8px 8px 4px; }
-  .hero .byline img { width: 144px; height: 180px; border-radius: 0; object-position: center top; border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--red); transform: rotate(-2deg); filter: sepia(.12) contrast(1.02); }
+  .hero .byline { gap: 16px; margin: 12px 0 0; padding: 0 8px 6px 4px; }
+  .hero .byline img { width: 96px; height: 120px; border-radius: 0; object-position: center top; border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--red); transform: rotate(-2deg); filter: sepia(.12) contrast(1.02); }
   .hero .byline p { font-size: 16px; }
   .byline .sub, .byline .signature { display: block; }
   .hero .byline .signature { font-size: 26px; margin-top: 8px; white-space: nowrap; }
@@ -249,19 +250,14 @@
   .facts { list-style: none; padding: 0; margin: 10px 0; }
   .facts li { padding: 7px 0 7px 26px; position: relative; font-size: 16.5px; border-bottom: 1px solid var(--rule); }
   .facts li::before { content: ""; position: absolute; left: 2px; top: 15px; width: 12px; height: 8px; background: linear-gradient(90deg, var(--green) 0 33%, var(--white) 33% 66%, var(--red) 66%); outline: 1px solid var(--rule); }
-  .dates { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
-  .dates div { border: 2px solid var(--ink); background: var(--paper-light); padding: 10px; text-align: center; }
-  .dates b { display: block; font-family: var(--display); font-size: 26px; color: var(--red); line-height: 1.1; }
-  .dates div > span { font-size: 14px; color: var(--ink-soft); }
-  .link-plain { color: var(--red-dark); font-weight: 600; }
   .share-note { font-size: 15px; color: var(--green-dark); text-align: center; min-height: 1.5em; margin: 6px 0 0; }
 
   footer { text-align: center; font-size: 13px; color: var(--ink-soft); padding: 8px 16px 32px; }
 
   /* ---------- CONSENT (solo se c'è un Meta Pixel ID) ---------- */
   .consent {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
-    background: var(--ink); color: var(--paper-light); padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    position: fixed; left: 0; right: 0; bottom: var(--bar-h, 72px); z-index: 50;
+    background: var(--ink); color: var(--paper-light); padding: 12px 16px;
     font-size: 15px; box-shadow: 0 -3px 0 var(--red);
   }
   .consent p { margin: 0 0 8px; max-width: 520px; margin-left: auto; margin-right: auto; }
@@ -275,7 +271,6 @@
 
   @media (min-width: 700px) {
     .wrap { padding: 0 24px; }
-    .bridge { margin: 18px -16px; }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -285,13 +280,16 @@
 </head>
 <body>
 <div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="topbar">
+  <span>Flash Course CILS B1</span>
+  <a class="enrol" data-src="header" href="#" target="_blank" rel="noopener">Iscriviti →</a>
+</div>
 
 <main class="wrap">
   <header class="hero" id="hero">
     <p class="kicker">Test gratuito · CILS B1</p>
     <h1>Sei pronto per il CILS&nbsp;B1?</h1>
     <div class="banner">Scoprilo in 3 minuti</div>
-    <p class="hero-note">10 domande di grammatica. Rispondi subito: la prima è qui sotto.</p>
     <!-- Foto di Maria in alto: appare solo se CONFIG.photo è impostato -->
     <div class="byline" hidden>
       <img class="maria-face" alt="La prof.ssa Maria" width="144" height="180">
@@ -322,61 +320,35 @@
         <div>
           <h2 id="r-title" tabindex="-1">Il tuo risultato</h2>
           <p class="sr-only" id="r-score-sr"></p>
-          <p class="band-title" id="r-band" style="margin:0;font-family:var(--display);font-weight:700;"></p>
+          <p class="band-title" id="r-band"></p>
         </div>
       </div>
-      <p id="r-band-text" style="margin:0"></p>
-
-      <div class="weak" id="r-weak-box">
-        <span class="label">Il tuo punto debole</span>
-        <span class="val" id="r-weak"></span>
-        <span id="r-weak-detail" style="display:block;font-size:15px;color:var(--ink-soft)"></span>
-      </div>
-
-      <div id="r-errors-wrap">
-        <h3>Le tue risposte sbagliate</h3>
-        <ol class="errors" id="r-errors"></ol>
-      </div>
-
-      <div class="bridge">
-        <h3>Attenzione: questo è solo l'inizio</h3>
-        <p>Questo test misura <b>solo la grammatica</b>. Non è un esame ufficiale e non dice se passerai il CILS.</p>
-        <p>L'esame CILS B1 ha <b>quattro prove</b>, e c'è anche il tempo da gestire:</p>
-        <ul class="parts">
-          <li>Ascolto<span>capire audio veri</span></li>
-          <li>Lettura<span>testi e domande</span></li>
-          <li>Scrittura<span>lettere e testi brevi</span></li>
-          <li>Orale<span>parlare con l'esaminatore</span></li>
-        </ul>
-        <p style="margin:0">La grammatica aiuta in tutte e quattro. Ma per l'esame servono anche pratica, strategia e sicurezza.</p>
-      </div>
-
-      <div class="offer" id="r-offer">
-        <span class="tag">Il passo giusto per te</span>
-        <h4 id="r-offer-title"></h4>
-        <p id="r-offer-text"></p>
-      </div>
-
-      <div class="code-box">
-        <div class="label">Il tuo codice personale</div>
-        <div class="code" id="r-code">B1-0-TEMPI</div>
-      </div>
-      <p class="hint">Manda questo codice a Maria: dal codice capisce subito il tuo livello e ti risponde personalmente.</p>
+      <p class="r-line" id="r-band-text"></p>
+      <p class="r-bridge">Il test misura <b>solo la grammatica</b>. All'esame ci sono 4 prove (Ascolto, Lettura, Scrittura, Orale) e poco tempo: nel corso le alleni tutte.</p>
 
       <div class="byline cta" hidden>
-        <img class="maria-face" alt="La prof.ssa Maria" width="112" height="112" loading="lazy">
-        <p><b>Ti risponde Maria, di persona.</b>Niente risposte automatiche.</p>
+        <img class="maria-face" alt="La prof.ssa Maria" width="88" height="88" loading="lazy">
+        <p><b>Il corso con la prof.ssa Maria</b>Dottorato in italianistica</p>
       </div>
-      <a class="btn" id="dm-btn" href="#" target="_blank" rel="noopener">Invia il tuo codice a Maria</a>
-      <a class="btn green" id="wa-btn" href="#" target="_blank" rel="noopener" hidden>Scrivi su WhatsApp</a>
+      <a class="btn enrol" data-src="result" href="#" target="_blank" rel="noopener">Iscriviti al Flash Course</a>
+      <p class="cta-meta">Inizio <span class="cfg-start">1° Febbraio</span> · massimo <span class="cfg-seats">5</span> studenti per gruppo</p>
+      <p class="ask">Hai una domanda? <a class="ig-link" href="#" target="_blank" rel="noopener">Scrivimi su Instagram</a><span class="wa-wrap" hidden> · <a class="wa-link" href="#" target="_blank" rel="noopener">WhatsApp</a></span></p>
 
-      <div class="after-dm" id="after-dm" hidden>
-        <p id="after-dm-status" style="margin:0"></p>
-        <label for="dm-text" id="dm-text-label">Il tuo messaggio:</label>
-        <textarea id="dm-text" readonly></textarea>
-        <a class="btn small" id="dm-open" href="#" target="_blank" rel="noopener">Apri la chat con Maria</a>
-      </div>
+      <details class="errs" id="r-errors-wrap">
+        <summary>Vedi i tuoi errori (<span id="r-err-n">0</span>)</summary>
+        <p class="weak-line">Il tuo punto debole: <b id="r-weak"></b> (<span id="r-weak-detail"></span>)</p>
+        <ol class="errors" id="r-errors"></ol>
+      </details>
     </div>
+
+    <section class="card" aria-labelledby="course-title">
+      <h3 id="course-title">Il Flash Course CILS B1</h3>
+      <ul class="facts">
+        <li>Simulazioni complete delle 4 prove, su esami ufficiali</li>
+        <li>Mini-gruppi di massimo <span class="cfg-seats">5</span> studenti e lezioni individuali</li>
+        <li>Strategie per il tempo e feedback personalizzato</li>
+      </ul>
+    </section>
 
     <!-- CHI È LA PROF.SSA MARIA -->
     <section class="about card" aria-labelledby="about-title">
@@ -384,32 +356,15 @@
       <figure class="photo" id="photo" hidden>
         <img id="photo-img" alt="La prof.ssa Maria" width="800" height="1000" loading="lazy">
       </figure>
-      <h3 id="about-title" style="margin-top:0">Chi è la prof.ssa Maria</h3>
-      <p style="margin:0 0 8px;font-size:16.5px">Maria ha un <b>dottorato di ricerca (PhD) in italianistica</b> ed è specialista di lingua italiana. Prepara studenti stranieri all'esame CILS B1, per la cittadinanza e per il livello standard.</p>
-
-      <h3>Il Flash Course CILS B1</h3>
-      <ul class="facts">
-        <li>Mini-gruppi: massimo <span class="cfg-seats">5</span> studenti</li>
-        <li>Lezioni individuali</li>
-        <li>Simulazioni complete su prove ufficiali: Ascolto, Lettura, Scrittura, Orale</li>
-        <li>Strategie per gestire il tempo all'esame</li>
-        <li>Feedback personalizzato sui tuoi testi e sul tuo orale</li>
-      </ul>
-      <div class="dates">
-        <div><b class="cfg-start">1° Febbraio</b><span>inizio del corso</span></div>
-        <div><b><span class="cfg-seats">5</span> posti</b><span>al massimo per gruppo</span></div>
-      </div>
-      <p style="font-size:16px;margin:0">Hai già deciso? <a class="link-plain" id="enrol-link" href="#" target="_blank" rel="noopener">Iscriviti direttamente al Flash Course →</a></p>
+      <h3 id="about-title">La prof.ssa Maria</h3>
+      <p style="margin:0;font-size:16.5px">Dottorato di ricerca (PhD) in italianistica, specialista di lingua italiana. Prepara studenti stranieri al CILS B1, per la cittadinanza e per il livello standard.</p>
+      <a class="btn enrol" data-src="result-bottom" href="#" target="_blank" rel="noopener">Iscriviti al Flash Course</a>
+      <p class="cta-meta">Inizio <span class="cfg-start">1° Febbraio</span> · massimo <span class="cfg-seats">5</span> studenti per gruppo</p>
       <p class="signature small">la prof.ssa Maria</p>
     </section>
 
-    <section class="card" aria-labelledby="share-title">
-      <h3 id="share-title" style="margin-top:0">Sfida un amico</h3>
-      <p style="margin:0;font-size:16.5px">Anche un tuo amico prepara il CILS B1? Mandagli il test: vediamo chi fa più punti.</p>
-      <button class="btn green" id="share-btn" type="button">Sfida un amico</button>
-      <p class="share-note" id="share-note" aria-live="polite"></p>
-      <button class="btn ghost" id="restart-btn" type="button">Rifai il test</button>
-    </section>
+    <p class="mini-links"><button type="button" id="share-btn">Sfida un amico</button> · <button type="button" id="restart-btn">Rifai il test</button></p>
+    <p class="share-note" id="share-note" aria-live="polite"></p>
   </section>
 
   <noscript><p class="card">Per fare il test devi attivare JavaScript nel browser.</p></noscript>
@@ -419,6 +374,14 @@
   <p style="margin:0">Test gratuito e non ufficiale. Non è collegato all'Università per Stranieri di Siena.</p>
   <p class="signature" style="font-size:28px;margin-top:6px">la prof.ssa Maria</p>
 </footer>
+
+<!-- Barra fissa per l'iscrizione: sempre visibile, tranne quando un bottone di iscrizione è già sullo schermo -->
+<div class="enrol-bar" id="enrol-bar">
+  <div class="in">
+    <p><b>Inizio <span class="cfg-start">1° Febbraio</span></b><span class="cfg-seats">5</span> posti per gruppo</p>
+    <a class="btn enrol" data-src="bar" href="#" target="_blank" rel="noopener">Iscriviti</a>
+  </div>
+</div>
 
 <div class="consent" id="consent" role="region" aria-label="Consenso cookie" hidden>
   <p>Usiamo il pixel di Meta (cookie) solo per misurare la pubblicità su Instagram. Il test funziona anche se rifiuti.</p>
@@ -504,19 +467,14 @@ const AREAS = {
 };
 const AREA_ORDER = ["TEMPI", "PRONOMI", "CONNETTIVI", "MODALI", "LESSICO"];
 
+/* Tutti i risultati portano alla stessa iscrizione: cambia solo la frase. */
 const BANDS = [
   { min: 8, title: "Ottima base",
-    text: "Sei pronto/a per una preparazione mirata al CILS B1.",
-    offerTitle: "Flash Course CILS B1",
-    offerText: () => `La grammatica c'è. Ora ti serve il formato dell'esame: simulazioni complete, tempi, strategie. Mini-gruppo di massimo ${CONFIG.seats} studenti, inizio ${CONFIG.startDate}.` },
+    text: "Sei pronto/a per una preparazione mirata al CILS B1." },
   { min: 5, title: "Molto vicino/a",
-    text: "Sai già parecchio, ma ti servono struttura e sicurezza per l'esame.",
-    offerTitle: "Flash Course + 15 minuti gratis",
-    offerText: () => `Prima facciamo insieme un controllo gratuito del tuo orale (15 minuti). Poi decidi se entrare nel Flash Course: mini-gruppo di massimo ${CONFIG.seats} studenti, inizio ${CONFIG.startDate}.` },
-  { min: 0, title: "Prima le basi",
-    text: "Prima conviene consolidare le basi A2 prima del formato d'esame — scegliamo insieme il passo giusto.",
-    offerTitle: "Prima lezioni individuali",
-    offerText: () => `Con alcune lezioni individuali rinforziamo le basi A2, al tuo ritmo. Quando sei pronto/a, entri in un gruppo B1. Scrivi a Maria: ti dice da dove cominciare.` }
+    text: "Sai già parecchio: ora ti servono struttura e sicurezza per l'esame." },
+  { min: 0, title: "Prima le basi A2",
+    text: "Ti conviene rinforzare le basi A2: nel corso ci sono anche lezioni individuali per lavorare sulle basi." }
 ];
 
 /* ===================================================================== */
@@ -595,7 +553,7 @@ function answer(value) {
   next.textContent = state.index === QUESTIONS.length - 1 ? "Vedi il risultato →" : "Avanti →";
   next.hidden = false;
   next.focus({ preventScroll: true });
-  if (next.getBoundingClientRect().bottom > window.innerHeight) next.scrollIntoView({ block: "nearest" });
+  if (next.getBoundingClientRect().bottom > window.innerHeight - barHeight()) next.scrollIntoView({ block: "nearest" });
 }
 
 function nextQuestion() {
@@ -630,18 +588,15 @@ function computeResult() {
     )[0];
   }
   const band = BANDS.find((b) => score >= b.min);
-  return { score, area, band, wrong, code: `B1-${score}-${area}` };
+  return { score, area, band, wrong };
 }
 
 let lastResult = null;
-function dmMessage(r) {
-  return `Ciao Maria! Ho fatto il test CILS B1. Il mio codice è ${r.code}. Che cosa mi consigli?`;
-}
 
 function showResult() {
   const r = computeResult();
   lastResult = r;
-  track("QuizComplete", { score: r.score, code: r.code });
+  track("QuizComplete", { score: r.score, area: r.area });
   $("quiz").hidden = true;
   $("hero").hidden = true;
   $("result").hidden = false;
@@ -650,16 +605,6 @@ function showResult() {
   $("r-score-sr").textContent = `Hai risposto bene a ${r.score} domande su 10.`;
   $("r-band").textContent = r.band.title;
   $("r-band-text").textContent = r.band.text;
-
-  if (r.area === "TOP") {
-    $("r-weak-box").querySelector(".label").textContent = "Grammatica";
-    $("r-weak").textContent = "Nessun errore!";
-    $("r-weak-detail").textContent = "Adesso il lavoro vero è sulle quattro prove dell'esame.";
-  } else {
-    $("r-weak-box").querySelector(".label").textContent = "Il tuo punto debole";
-    $("r-weak").textContent = AREAS[r.area].label;
-    $("r-weak-detail").textContent = AREAS[r.area].detail;
-  }
 
   const list = $("r-errors");
   list.innerHTML = "";
@@ -677,20 +622,13 @@ function showResult() {
       `<span class="why">${esc(q.why)}</span>`;
     list.appendChild(li);
   });
-  $("r-errors-wrap").hidden = r.wrong.length === 0;
-
-  $("r-offer-title").textContent = r.band.offerTitle;
-  $("r-offer-text").textContent = r.band.offerText();
-
-  $("r-code").textContent = r.code;
-  const igUrl = `https://ig.me/m/${encodeURIComponent(CONFIG.instagram)}`;
-  $("dm-btn").href = igUrl;
-  $("dm-open").href = igUrl;
-  $("after-dm").hidden = true;
-  if (CONFIG.whatsapp) {
-    const wa = $("wa-btn");
-    wa.hidden = false;
-    wa.href = `https://wa.me/${CONFIG.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(dmMessage(r))}`;
+  const errWrap = $("r-errors-wrap");
+  errWrap.hidden = r.wrong.length === 0;
+  errWrap.open = false;
+  $("r-err-n").textContent = r.wrong.length;
+  if (r.area !== "TOP") {
+    $("r-weak").textContent = AREAS[r.area].label;
+    $("r-weak-detail").textContent = AREAS[r.area].detail;
   }
   $("share-note").textContent = "";
 
@@ -698,7 +636,7 @@ function showResult() {
   $("r-title").focus({ preventScroll: true });
 }
 
-/* ---------- copia negli appunti ---------- */
+/* ---------- copia negli appunti (per «Sfida un amico») ---------- */
 function legacyCopy(text) {
   const ta = document.createElement("textarea");
   ta.value = text;
@@ -717,46 +655,24 @@ async function asyncCopy(text) {
   try { await navigator.clipboard.writeText(text); return true; } catch (e) { return false; }
 }
 
-function openUrl(url) {
-  const w = window.open(url, "_blank");
-  if (!w) window.location.href = url;
+/* ---------- barra fissa: altezza e visibilità ---------- */
+function barHeight() {
+  const bar = $("enrol-bar");
+  return bar && !bar.classList.contains("off") ? bar.offsetHeight : 0;
 }
-
-async function onDmClick(ev) {
-  ev.preventDefault();
-  if (!lastResult) return;
-  const msg = dmMessage(lastResult);
-  const url = $("dm-btn").href;
-  track("Contact", null, true);
-  $("dm-text").value = msg;
-  $("after-dm").hidden = false;
-
-  // 1) copia sincrona: così possiamo aprire Instagram nello stesso tocco
-  if (legacyCopy(msg)) {
-    copied(true);
-    openUrl(url);
-    return;
-  }
-  // 2) API moderna degli appunti
-  if (await asyncCopy(msg)) {
-    copied(true);
-    window.location.href = url;
-    return;
-  }
-  // 3) niente appunti: mostriamo il testo da copiare a mano
-  copied(false);
-}
-function copied(ok) {
-  const s = $("after-dm-status");
-  if (ok) {
-    s.className = "ok-msg";
-    s.textContent = "Messaggio copiato ✓ Nella chat con Maria tieni premuto e scegli «Incolla».";
-  } else {
-    s.className = "ko-msg";
-    s.textContent = "Non riesco a copiare in automatico. Tieni premuto sul testo qui sotto, copialo e poi apri la chat.";
-    const ta = $("dm-text");
-    ta.focus({ preventScroll: true });
-    ta.select();
+function setupEnrolBar() {
+  const bar = $("enrol-bar");
+  const setH = () => document.documentElement.style.setProperty("--bar-h", bar.offsetHeight + "px");
+  setH();
+  window.addEventListener("resize", setH);
+  // nasconde la barra quando un grande bottone di iscrizione è già visibile (evita due bottoni uguali)
+  if ("IntersectionObserver" in window) {
+    const visible = new Set();
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)));
+      bar.classList.toggle("off", visible.size > 0);
+    });
+    document.querySelectorAll("#result .btn.enrol").forEach((el) => io.observe(el));
   }
 }
 
@@ -815,7 +731,6 @@ function setupConsent() {
 function init() {
   document.querySelectorAll(".cfg-seats").forEach((el) => (el.textContent = CONFIG.seats));
   document.querySelectorAll(".cfg-start").forEach((el) => (el.textContent = CONFIG.startDate));
-  $("enrol-link").href = CONFIG.enrolUrl;
   if (CONFIG.photo) {
     const img = $("photo-img");
     img.onerror = () => ($("photo").hidden = true);
@@ -829,8 +744,21 @@ function init() {
     });
   }
   $("next-btn").addEventListener("click", nextQuestion);
-  $("dm-btn").addEventListener("click", onDmClick);
-  $("wa-btn").addEventListener("click", () => track("Contact", { channel: "whatsapp" }, true));
+  document.querySelectorAll("a.enrol").forEach((a) => {
+    a.href = CONFIG.enrolUrl;
+    a.addEventListener("click", () => track("Lead", { source: a.dataset.src, content_name: "Flash Course CILS B1" }, true));
+  });
+  document.querySelectorAll("a.ig-link").forEach((a) => {
+    a.href = `https://ig.me/m/${encodeURIComponent(CONFIG.instagram)}`;
+    a.addEventListener("click", () => track("Contact", { channel: "instagram" }, true));
+  });
+  if (CONFIG.whatsapp) {
+    document.querySelectorAll(".wa-wrap").forEach((w) => (w.hidden = false));
+    document.querySelectorAll("a.wa-link").forEach((a) => {
+      a.href = `https://wa.me/${CONFIG.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent("Ciao Maria, ho una domanda sul Flash Course CILS B1.")}`;
+      a.addEventListener("click", () => track("Contact", { channel: "whatsapp" }, true));
+    });
+  }
   $("share-btn").addEventListener("click", onShare);
   $("restart-btn").addEventListener("click", () => {
     prepareQuiz();
@@ -843,6 +771,7 @@ function init() {
     renderQuestion(false);
     window.scrollTo(0, 0);
   });
+  setupEnrolBar();
   setupConsent();
   prepareQuiz();
   renderQuestion(false);
