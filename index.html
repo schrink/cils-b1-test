@@ -234,6 +234,16 @@
   .byline p { margin: 0; font-size: 15px; line-height: 1.35; }
   .byline b { display: block; }
   .byline.cta { margin: 0 0 14px; }
+  .byline.cta img { width: 112px; height: 112px; }
+  .byline.cta p { font-size: 16px; }
+  .hero .byline { gap: 16px; margin: 16px 0 6px; padding: 0 8px 8px 4px; }
+  .hero .byline img { width: 144px; height: 180px; border-radius: 0; object-position: center top; border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--red); transform: rotate(-2deg); filter: sepia(.12) contrast(1.02); }
+  .hero .byline p { font-size: 16px; }
+  .byline .sub, .byline .signature { display: block; }
+  .hero .byline .signature { font-size: 26px; margin-top: 8px; white-space: nowrap; }
+  .hero.compact .byline { margin-top: 6px; padding-bottom: 2px; }
+  .hero.compact .byline img { width: 64px; height: 64px; border-radius: 50%; object-position: center 20%; transform: none; border-color: var(--red); box-shadow: 0 0 0 3px var(--paper-light), 0 0 0 5px var(--green); }
+  .hero.compact .byline .signature, .hero.compact .byline .sub { display: none; }
   .signature { font-family: var(--script); font-size: 42px; color: var(--red); line-height: 1; margin: 4px 0 0; }
   .signature.small { font-size: 30px; text-align: right; margin: 10px 0 0; }
   .facts { list-style: none; padding: 0; margin: 10px 0; }
@@ -284,8 +294,8 @@
     <p class="hero-note">10 domande di grammatica. Rispondi subito: la prima è qui sotto.</p>
     <!-- Foto di Maria in alto: appare solo se CONFIG.photo è impostato -->
     <div class="byline" hidden>
-      <img class="maria-face" alt="La prof.ssa Maria" width="72" height="72">
-      <p><b>Test preparato dalla prof.ssa Maria</b>Dottorato in italianistica · preparazione CILS</p>
+      <img class="maria-face" alt="La prof.ssa Maria" width="144" height="180">
+      <p><b>Test preparato dalla prof.ssa Maria</b><span class="sub">Dottorato in italianistica · preparazione CILS B1</span><span class="signature" aria-hidden="true">la prof.ssa Maria</span></p>
     </div>
   </header>
 
@@ -354,7 +364,7 @@
       <p class="hint">Manda questo codice a Maria: dal codice capisce subito il tuo livello e ti risponde personalmente.</p>
 
       <div class="byline cta" hidden>
-        <img class="maria-face" alt="La prof.ssa Maria" width="72" height="72" loading="lazy">
+        <img class="maria-face" alt="La prof.ssa Maria" width="112" height="112" loading="lazy">
         <p><b>Ti risponde Maria, di persona.</b>Niente risposte automatiche.</p>
       </div>
       <a class="btn" id="dm-btn" href="#" target="_blank" rel="noopener">Invia il tuo codice a Maria</a>
@@ -429,7 +439,7 @@ const CONFIG = {
   seats: 5,                                  // posti massimi per gruppo
   whatsapp: "",                              // es. "393401234567" (solo cifre, con prefisso). Vuoto = nessun bottone WhatsApp
   metaPixelId: "",                           // es. "123456789012345". Vuoto = nessun tracciamento, nessun cookie, nessun banner
-  photo: ""                                  // es. "maria.jpg" (file accanto a index.html). Vuoto = foto nascosta
+  photo: "maria.jpg"                                  // es. "maria.jpg" (file accanto a index.html). Vuoto = foto nascosta
 };
 
 /* =====================================================================
